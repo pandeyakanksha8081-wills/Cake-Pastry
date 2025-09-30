@@ -1,0 +1,105 @@
+.s{
+    font-size:13px;
+    
+}
+
+.n a:hover{
+    color: rgb(144, 207, 209) !important;
+}
+
+.f{
+font-family: "Overlock";
+font-size: 22px;
+font-weight: 700;
+text-align: center;
+text-transform: uppercase;
+color: #a9802a;
+padding: 15px;}
+
+
+.f1:hover
+{
+   margin-top: -10px;
+  transition: 0.4s ease-in-out;
+  border-radius: 20px;
+}
+
+.f2:hover
+{
+   margin-top: -10px;
+  transition: 0.4s ease-in-out;
+  
+}
+
+.social-iconss a>i:hover{
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  text-align: center;
+   display: flex; 
+  box-shadow: 2px 2px 6px 2px yellow;
+}
+
+.social-icons a:hover{
+  background-color: rgba(241, 235, 173, 0.927);
+  height: 50px;
+  width: 60px;
+  padding: 7px; 
+  border-radius: 50px;
+  justify-content: center;
+ }
+
+
+.testimonial-card {
+transition: all 0.3s ease-in-out;
+cursor: pointer;
+transform: translateY(0);
+}
+            
+            .testimonial-card:hover {
+              transform: translateY(-10px);
+              box-shadow: 0px 15px 20px rgba(236, 171, 92, 0.8) !important;
+            }
+
+            .customer-img {
+              transition: transform 0.3s ease;
+            }
+
+            .testimonial-card:hover .customer-img {
+              transform: scale(1.1);
+            }
+
+            .star-rating i {
+              transition: color 0.3s ease;
+            }
+
+            .testimonial-card:hover .star-rating i {
+              color: #FFD700 !important;
+              transform: rotate(360deg);
+              transition: transform 0.5s ease;
+            }
+
+            .testimonial-text {
+              position: relative;
+              padding: 20px;
+            }
+
+            .testimonial-text::before {
+              content: '"';
+              font-size: 60px;
+              color: rgba(169, 128, 42, 0.1);
+              position: absolute;
+              top: -10px;
+              left: 5px;
+              font-family: cursive;
+            }
+
+            @keyframes fadeIn {
+              from { opacity: 0; transform: translateY(20px); }
+              to { opacity: 1; transform: translateY(0); }
+            }
+
+            .card {
+              animation: fadeIn 1s ease-out;
+            }
+        
